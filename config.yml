@@ -1,30 +1,17 @@
 # Replace with your Discord Application ID
-application_id: "1311204057490259979"
+application_id: "1586924084921499743"
 
 # Activity type: 0 = Playing, 1 = Streaming, 2 = Listening, 3 = Watching
-type: 3
+type: 2
 
 # Activity Details
-name: "Youtube"
-details: "Watching Nexos Labs"
-state: "Subscribe"
+name: ". ℬ𝐚𝐛𝐲𝐝𝐨𝐥𝐥⸝⸝"
 
 # Activity Images
-largeImageKey: "1377844502521446490"
-largeImageText: "Watching Nexos Labs"
-smallImageKey: "1377845999464087653"
-smallImageText: "Subscribe"
+largeImageKey: "1000186606"
 
-# Activity URL (optional, works only with certain types)
-url: "https://www.youtube.com/@nexoscreator"
-
-# Activity Buttons (optional)
+# Activity Buttons
 buttons:
-  - name: "Visit Website"
-    url: "https://www.nexoscreator.tech"
-  - name: "GitHub Repo"
-    url: "https://github.com/nexoslabs/discord-24-7-rich-presence"
-
-# Activity Custom status
-custom_status: "Watching tutorials"
-custom_emoji: "🔥"
+  - label: "૮( ･ ༝ ･ ) ა"
+    url: "https://www.roblox.com/users/1840692652/profile"
+    
