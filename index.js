@@ -65,3 +65,6 @@ client
   .catch(() =>
     console.error("❌ Invalid or missing token. Check your .env file.")
   );
+const http = require('http');
+http.createServer((req, res) => res.end('RPC Alive')).listen(process.env.PORT || 3000);
+
