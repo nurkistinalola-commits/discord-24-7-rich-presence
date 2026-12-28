@@ -2,7 +2,7 @@
 application_id: "1586924084921499743"
 
 # Activity type: 0 = Playing, 1 = Streaming, 2 = Listening, 3 = Watching
-type: 3
+type: 2
 
 # Activity Details
 name: ". ℬ𝐚𝐛𝐲𝐝𝐨𝐥𝐥⸝⸝"
@@ -10,10 +10,11 @@ details: "⠀"
 state: "⠀"
 
 # Activity Images
-largeImageKey: "1000186606"
+largeImageKey: "https://imgur.com"
+largeImageText: ". ℬ𝐚𝐛𝐲𝐝𝐨𝐥𝐥⸝⸝"
 
 # Activity Buttons
 buttons:
   - name: "૮( ･ ༝ ･ ) ა"
-    url: "https://roblox.com"
+    url: "https://www.roblox.com/users/1840692652/profile"
     
