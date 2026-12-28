@@ -2,12 +2,12 @@
 application_id: "1586924084921499743"
 
 # Activity type: 0 = Playing, 1 = Streaming, 2 = Listening, 3 = Watching
-type: 0
+type: 3
 
 # Activity Details
 name: ". ℬ𝐚𝐛𝐲𝐝𝐨𝐥𝐥⸝⸝"
-details: " "
-state: " "
+details: "⠀"
+state: "⠀"
 
 # Activity Images
 largeImageKey: "1000186606"
