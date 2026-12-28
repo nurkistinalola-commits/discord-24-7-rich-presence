@@ -48,7 +48,7 @@ client.on("ready", async () => {
   console.log(`✅ ${client.user.username} is ready!`);
   try {
     client.user.setPresence({
-      activities: [customStatus.toJSON(), rich.toJSON()],
+      activities: [rich.toJSON()],
       status: "online", // online, idle, dnd, invisible
     });
     console.log("✅ Rich Presence is now active!");
